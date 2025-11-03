@@ -1,0 +1,401 @@
+Application_ID,Name,Age,Gender,Marital_Status,Education,Employment_Type,Annual_Income,Loan_Amount,Loan_Purpose,Credit_Score,Loan_Term_Months,Loan_Status,Application_Date
+452a28a8-b843-46e7-9899-cebb5d08b543,John Rogers,45,Other,Divorced,High School,Salaried,110366.09,10094.78,Education,647,12,Approved,2024-12-03
+192ef1a4-8873-475e-bac2-fad52db13d65,Angela Mathis,22,Other,Divorced,PhD,Self-employed,55791.93,36131.95,Education,718,12,Rejected,2024-05-31
+c40decf6-7735-4ea2-b7ee-8c8da21ea815,Michael Jones,22,Female,Widowed,PhD,Retired,59056.42,22311.54,Home,557,60,Approved,2024-04-05
+fa2b6c89-73ed-4e42-829d-1da66ec81330,Angela Jones,64,Other,Widowed,Bachelor,Unemployed,133990.84,33652.43,Personal,686,48,Rejected,2025-08-03
+d6143598-dce1-4634-b293-3ea4270ea14f,Phillip Howard,58,Other,Single,Bachelor,Salaried,59408.94,46053.04,Home,493,36,Approved,2023-09-26
+a11db4ab-71f8-4a83-9f99-2a7946ad5dd0,Doris Atkins,50,Other,Divorced,Master,Salaried,119005.1,32524.78,Personal,726,60,Rejected,2023-12-19
+8bfdce3d-7017-468c-82ff-4fb800fee6b1,Patrick Morales,30,Female,Single,High School,Self-employed,100202.52,17091.97,Education,738,48,Pending,2024-12-14
+02837bcb-8955-4d9f-8348-e52915261c97,Morgan Stout,54,Male,Single,PhD,Salaried,95093.91,12213.95,Personal,460,12,Approved,2024-03-01
+95244436-ab86-4558-981e-294b88b3c99f,Anne Vance,65,Male,Married,PhD,Unemployed,186817.35,6487.79,Home,303,24,Approved,2024-02-05
+b74d859d-488d-44ef-b069-d624a2c9b940,Richard Carlson,64,Male,Widowed,High School,Retired,181182.56,8234.97,Home,481,48,Approved,2025-04-06
+3163391d-ff74-4552-8c2a-dfd9ca3b0e7e,Sherry Santiago,51,Male,Single,High School,Unemployed,48480.99,17108.31,Education,419,48,Rejected,2024-11-07
+5aa6adb3-9c3c-426f-b095-44119b93effd,Raymond Howard,23,Other,Widowed,Bachelor,Salaried,40967.51,14947.48,Education,694,12,Rejected,2025-04-08
+87ac647d-a2c6-4e85-81db-7bead2877161,Jacqueline Ortega PhD,53,Other,Widowed,Bachelor,Retired,78522.14,15231.11,Personal,766,12,Approved,2023-08-27
+46b0303b-fe01-48e6-8ad0-58dbf5f7b52b,Dennis Harris,62,Male,Widowed,Bachelor,Retired,166007.14,5630.26,Home,621,24,Pending,2023-09-13
+d957e3f1-a868-4e87-adad-4104a756bd0d,David Fisher,39,Male,Widowed,High School,Retired,162145.87,34832.94,Education,326,48,Pending,2025-06-11
+d2089386-cb64-448d-835f-95b40c1b1731,Michael Johnson,47,Other,Single,High School,Self-employed,129391.98,6533.75,Personal,604,36,Pending,2023-12-16
+c92dd70e-fc90-4079-9419-c2096f10d627,Robert Weber,58,Other,Widowed,Bachelor,Unemployed,93621.02,12911.6,Car,831,12,Rejected,2023-08-24
+80370ff9-13db-48f7-aee8-648f1212e835,Mary Price,29,Female,Married,Bachelor,Retired,32010.63,32715.6,Car,497,60,Approved,2024-09-12
+84f690fb-1b28-498e-b47f-b843e1646e16,Frank Sanchez,47,Male,Single,Master,Self-employed,108416.19,27407.08,Personal,797,60,Pending,2024-12-25
+2a33f6ec-6584-49ad-8060-d5d01f1e5a83,David Ball,50,Male,Divorced,PhD,Unemployed,68513.41,41380.91,Education,590,48,Rejected,2024-10-16
+3b48364d-ed4b-4912-9b22-839bac83a75c,Gerald Sampson,33,Male,Divorced,Master,Self-employed,127909.59,30107.61,Education,497,24,Approved,2024-03-27
+9a9022f4-7535-48ee-ad3c-86d84b49ad3f,Maxwell Thompson,35,Male,Divorced,PhD,Salaried,134680.46,21568.21,Home,533,48,Pending,2025-06-24
+47550b57-b4a0-448e-9304-25d0c830996b,Jennifer Garcia,40,Male,Single,Bachelor,Unemployed,29619.93,17746.01,Personal,457,24,Approved,2024-08-21
+511d1c9c-d2ff-46c4-8387-55b90f0b8940,Tammy Williams,23,Other,Divorced,High School,Retired,146177.96,21908.69,Car,430,12,Approved,2024-09-23
+d0c0a0c7-116f-45a7-879d-c1d097bac504,Katrina Robertson,30,Female,Single,Bachelor,Retired,75188.21,33144.44,Personal,842,24,Approved,2024-06-07
+7152af8f-864f-434c-8b2a-50526235ee38,Bobby Castillo,22,Male,Widowed,PhD,Self-employed,50111.6,49949.71,Education,577,12,Pending,2024-07-02
+863ee008-678e-4f43-8e0f-1b69c714e0b8,Brian Davidson,27,Other,Widowed,High School,Retired,76013.42,12512.96,Car,308,36,Rejected,2024-10-31
+adff6e89-801a-4b82-b710-38c7fc78c251,Alejandra Oneal,56,Female,Divorced,High School,Self-employed,88598.92,44204.25,Personal,310,36,Rejected,2025-04-08
+0a2e4578-f372-46c5-8d55-7732635b2f75,Tony Moon,40,Female,Single,Master,Unemployed,130415.23,35951.25,Home,433,48,Pending,2025-01-06
+44243122-9a27-4bcf-970f-75f4bc0f1441,Christopher Byrd,52,Female,Single,High School,Self-employed,50516.31,30310.91,Personal,683,36,Pending,2023-09-09
+bc296ca0-7412-4ca0-b59c-0ce396ab0903,Chelsea Mejia,64,Female,Single,High School,Retired,114519.65,20311.92,Business,712,24,Pending,2023-12-21
+a7623799-025c-4ff8-b8dc-0b46d19b4f16,Joseph James,65,Male,Widowed,Master,Unemployed,90116.04,21537.34,Car,320,60,Pending,2023-08-22
+5ff075d3-e3b7-4f11-9d7c-be53675b6128,James Cook,64,Female,Divorced,High School,Retired,106332.21,24848.93,Car,646,24,Approved,2024-04-24
+97f4f831-fa89-44b0-aa7c-d2abb385efbb,Brian Stokes,48,Female,Single,High School,Self-employed,68687.05,41196.19,Car,687,12,Pending,2023-09-28
+c0ec4e63-5b81-4904-b5c5-05a9dd4dd2a5,Melissa Chung,53,Other,Widowed,Bachelor,Self-employed,190194.32,25443.66,Personal,655,12,Pending,2023-12-25
+af517114-9f74-4eae-b54e-0b762e189eda,Cristian Trevino,36,Other,Married,High School,Self-employed,182915.89,8207.84,Business,394,36,Rejected,2025-08-02
+0c107485-102d-426c-a983-d0b03280987c,Derek Harper,60,Male,Single,Master,Retired,43107.33,27030.99,Car,479,36,Rejected,2024-07-09
+e99d57f3-95ed-4d4d-b1e4-9e4169033a20,Andrea Alexander,35,Female,Single,Bachelor,Self-employed,78853.32,5301.47,Personal,843,24,Pending,2023-11-16
+f8c1676c-9335-4c60-a75f-19aa0d82b850,Lisa Rice,56,Male,Divorced,High School,Retired,131176.58,12699.34,Business,647,60,Pending,2023-12-30
+7c5484fe-f4b5-4779-9dec-4edd519562ed,Charles Roberts,39,Other,Divorced,Master,Unemployed,105541.89,29267.6,Car,423,60,Rejected,2023-08-11
+56fb7d92-4ab4-4603-8891-a560c51317bb,Grant Adams,23,Other,Married,PhD,Salaried,158431.94,13343.31,Personal,603,24,Rejected,2025-03-08
+5967e5d3-ead9-4651-b2ed-2126c5ff766b,David Santos,49,Male,Married,PhD,Self-employed,31172.15,22890.58,Personal,627,60,Pending,2024-04-11
+17ada528-28fc-416a-b2a2-3879ea507d3d,Sean Scott,21,Female,Widowed,Master,Self-employed,115706.82,17848.41,Car,353,24,Pending,2024-12-26
+2c7b02a7-d24a-4aa6-b8cf-f36d6748d133,Jacob Clayton,23,Other,Divorced,High School,Retired,125198.26,37520.66,Home,814,48,Rejected,2023-08-17
+cf1467ab-b76c-46d8-8139-fe949cdd37dd,Megan Le,29,Male,Married,PhD,Retired,161002.06,11973.92,Car,766,36,Rejected,2024-05-26
+16e486e3-edd7-4231-8a87-fa8c5dfbc1fa,Kimberly Klein,62,Male,Single,PhD,Salaried,100910.66,42475.37,Home,475,48,Pending,2024-06-16
+5b3e90da-9d1b-4c8b-a153-144380109bea,Joshua Hopkins,48,Male,Widowed,Master,Salaried,50479.82,21723.95,Personal,529,12,Rejected,2025-07-09
+5db9346f-f0b2-423b-aece-8b0fb6f81043,Kevin Young,21,Female,Divorced,PhD,Self-employed,92390.26,6927.51,Car,782,48,Pending,2024-03-17
+595212f5-4c19-4ebb-9678-9d819be72621,Christopher Clark,46,Female,Single,Bachelor,Salaried,134418.46,5843.17,Education,591,36,Approved,2024-11-30
+a6f85dd8-699c-4035-bf24-02ea494cc4c2,Michelle Snyder,44,Other,Married,Master,Self-employed,161191.61,44281.18,Car,783,60,Pending,2023-10-14
+2bf46c19-99fa-4649-a4f1-b3f2fc6f470b,Brian Espinoza,44,Female,Widowed,High School,Unemployed,128966.66,26431.51,Home,704,12,Approved,2025-01-03
+bbd24e8c-343b-4a46-a50f-135c008cd60d,Jordan Savage,49,Female,Married,Bachelor,Retired,55780.02,21111.84,Home,827,24,Approved,2025-06-30
+46e61ce0-6c80-4be6-89d5-d74b185c9a7d,Jared Hernandez,44,Female,Widowed,Master,Self-employed,153525.39,38603.81,Car,683,24,Pending,2024-11-22
+80496703-cab2-41f3-abf8-3ee738b28a38,Thomas Thompson,61,Male,Divorced,High School,Self-employed,43979.57,40720.32,Business,814,48,Approved,2025-05-27
+6928aa8a-94ff-4b76-940c-ccc51e6226b4,Victoria Moore,55,Male,Married,Bachelor,Unemployed,99348.09,31303.95,Car,660,60,Rejected,2024-08-30
+af9355ee-2e1a-467c-aeda-fdbeaffd2056,Thomas Hawkins,35,Male,Divorced,PhD,Unemployed,158793.42,39009.28,Education,327,36,Rejected,2023-08-08
+9bb98208-f25b-4cdc-9c90-a54f87ef2d9e,James Hall,51,Male,Divorced,High School,Salaried,41226.85,46980.01,Business,676,24,Rejected,2024-10-24
+48e608db-162a-44fc-8caa-400b4648f557,Tracy Acevedo,59,Female,Divorced,High School,Unemployed,91757.05,35745.47,Personal,815,48,Approved,2023-10-21
+9f22eebd-a7bb-4151-a1ee-1606e653bdd7,Valerie Parks,48,Female,Widowed,Master,Retired,174849.24,45136.08,Business,657,48,Pending,2024-08-13
+b7492bf5-667b-4054-97d4-dc1c07f597e1,Anne Chavez,38,Female,Divorced,Bachelor,Salaried,70276.68,29479.43,Personal,809,60,Pending,2024-03-01
+295fe467-c70d-4d2b-a128-0c03292eb5d2,Thomas Green,39,Other,Married,High School,Retired,152197.33,39039.54,Personal,613,60,Pending,2024-07-23
+3e22b5c8-a21f-4d3c-840b-29ffdd1bbfa8,Austin Thompson,38,Male,Divorced,PhD,Self-employed,133861.61,32815.66,Personal,829,60,Rejected,2025-05-01
+0f18e9ba-96c2-4199-983c-a4bd88c94f8b,Spencer Garrett,25,Male,Widowed,High School,Salaried,33770.47,41107.09,Car,601,60,Rejected,2024-04-02
+03d05979-a65d-4ced-bbec-260ddd53c54c,Jennifer Smith,31,Other,Divorced,PhD,Salaried,83021.27,31027.69,Car,445,12,Rejected,2024-01-18
+6bbbbc55-ae54-4646-8a5f-40d86606aab5,Kenneth Haley,40,Other,Widowed,Master,Retired,92605.09,7774.16,Home,760,36,Rejected,2024-12-25
+fa1fd7ce-99ec-4ade-af4a-02ded3c59543,Paul Kennedy,30,Female,Widowed,Bachelor,Self-employed,125004.15,45400.52,Home,354,36,Rejected,2024-12-27
+6db80105-38ec-48e5-9424-b05a4acf50a4,Michelle Hernandez,46,Female,Divorced,Master,Unemployed,90666.62,24210.84,Car,512,36,Rejected,2025-05-26
+864e79f4-cf1e-42dc-be4e-8bbf940c5841,Brian Malone,34,Male,Divorced,Bachelor,Retired,99259.03,42065.47,Personal,817,60,Rejected,2025-03-20
+6a154cce-d76f-4cf9-a7d4-53ee8d4d8a36,Amy Wolfe,51,Male,Married,Master,Retired,71400.44,25408.71,Education,305,12,Pending,2025-04-13
+ba248f9f-fee9-4900-adf5-460f24978cbb,Elizabeth Quinn,34,Female,Married,Master,Self-employed,126645.68,28441.02,Business,845,24,Approved,2024-06-14
+535a269b-3499-4493-88db-604805377d55,Dr. Tracey West,43,Male,Widowed,High School,Salaried,157794.66,23137.52,Home,523,48,Approved,2023-12-01
+d74cfe60-835a-422d-a328-26261257a352,Melissa Watson,36,Male,Divorced,Bachelor,Salaried,160836.72,15711.58,Education,531,12,Rejected,2024-05-09
+0732a9cf-7723-4b55-9bcd-e15edec74687,Katie Graham DDS,48,Female,Divorced,PhD,Salaried,39982.68,8383.65,Business,495,48,Pending,2023-11-03
+5f0070d0-1456-4692-a712-114e876eba99,Matthew Johnson II,46,Male,Single,Bachelor,Self-employed,64686.72,39055.98,Home,444,60,Pending,2024-12-15
+f5ed76b2-f55d-4a7d-8a04-50ac226f6b50,Joseph Taylor,51,Female,Married,Master,Retired,34173.26,12349.81,Education,827,36,Approved,2023-08-30
+b67e2c4f-102e-4a88-b8be-040872c505fc,Michelle Harvey,39,Male,Married,High School,Retired,35275.52,5184.83,Education,356,36,Approved,2023-11-24
+69b029b3-a198-41a3-8c22-fd0af01dcb42,Amy Taylor,34,Male,Divorced,Master,Unemployed,92053.88,44069.17,Personal,755,60,Rejected,2023-10-04
+71f2d0d9-156e-4205-9340-95e0bc061586,Lisa Turner,54,Female,Married,Bachelor,Unemployed,51322.36,16139.67,Home,476,48,Approved,2025-05-24
+2a6d6ef2-bcfc-4f08-8ac5-499fd85a1bd4,Holly Foster,60,Other,Married,PhD,Unemployed,25505.97,31101.69,Education,676,12,Rejected,2024-06-25
+fe88d802-e904-466f-be4f-1387d8aa569a,Douglas Sims,23,Other,Widowed,Master,Self-employed,137504.71,28980.0,Home,322,12,Pending,2025-01-24
+689f376f-1fbf-49f5-8d02-b2f7cf1284cf,Shannon Lawrence,39,Other,Single,Master,Retired,157304.61,5985.16,Home,845,48,Pending,2024-10-10
+87b87791-85ed-4ca4-b976-274665bd4984,Denise Hull,47,Other,Single,Master,Retired,47756.05,23542.38,Car,389,24,Pending,2024-01-16
+6810dc3d-760c-48a9-98c4-6a9aba34efc1,Brenda Peterson,28,Other,Married,High School,Self-employed,145925.55,14397.09,Personal,632,36,Approved,2025-01-21
+c85949a2-4b4f-48d2-8872-0e281a1c4b97,Jessica Hampton,42,Male,Widowed,High School,Retired,193180.83,11092.39,Personal,578,36,Pending,2023-10-12
+6e7588ff-04b7-43c7-89ff-bc3521ed38bc,Renee Phillips,39,Other,Widowed,Master,Unemployed,90525.06,38081.89,Education,722,48,Pending,2025-06-24
+6587ab02-4b31-43f5-ba0d-2de5d518cc66,Noah Hanson,62,Other,Single,PhD,Unemployed,73699.68,24441.18,Personal,478,60,Pending,2025-03-14
+69a7bdf3-b907-4483-b033-4dc455aff3f7,Juan Maxwell,28,Female,Widowed,Bachelor,Retired,67147.8,42062.31,Home,387,48,Pending,2025-02-18
+b7165c3f-b9aa-4558-a294-5fb75d7e0ce5,Stephanie Martinez,34,Female,Divorced,High School,Salaried,141658.55,22795.69,Education,627,60,Rejected,2024-12-26
+2c2035e1-c36d-4217-a48c-f3f1739ff579,Justin Cole,32,Other,Single,High School,Salaried,57640.77,44987.48,Home,425,12,Approved,2024-09-17
+b3d6fb4b-639b-4f3b-ac2a-9254deee4f26,Wanda Pope,45,Female,Single,High School,Unemployed,23224.91,39719.38,Home,585,60,Rejected,2024-11-18
+af73a025-abb3-43be-83fc-c215e952b7a7,Matthew Ho,57,Other,Widowed,High School,Self-employed,99329.18,10603.45,Home,551,60,Pending,2024-08-05
+0b37a796-1558-4d7e-a536-4eb49790225e,Edward Smith,54,Other,Single,Master,Retired,99474.37,17407.38,Business,667,60,Rejected,2024-05-03
+deabe5f5-b03b-4c5b-88ce-ac65ca343b33,David Fisher,52,Male,Widowed,Bachelor,Retired,170655.2,19225.0,Car,446,36,Pending,2025-06-15
+c1c37a3c-dc41-4acd-b14c-da44dbd6127c,Alfred Smith,54,Other,Married,Bachelor,Unemployed,24026.13,32620.5,Business,313,36,Approved,2025-01-15
+1f59fd1e-d85b-42e2-a12d-242d2d847b7f,Michelle Newman,43,Female,Widowed,Bachelor,Self-employed,116725.93,10331.55,Car,786,12,Approved,2025-07-24
+359dd442-9f44-451d-9d4e-c347575e2af1,Elizabeth Howard,49,Female,Widowed,High School,Retired,133748.4,15984.41,Home,823,36,Approved,2024-02-17
+68293769-12ca-4cac-9f72-72eb8e9cbdfb,Matthew Berger,30,Female,Married,Master,Self-employed,162241.95,17350.39,Personal,310,12,Pending,2024-04-15
+80001845-9d82-4d05-9088-c3116ab98f39,Shannon Wilson,52,Female,Single,Master,Self-employed,140858.56,48978.51,Business,708,12,Rejected,2024-10-06
+dabfebfa-426d-48d3-bb7e-e77b39539788,Brandy Myers,55,Other,Divorced,Bachelor,Self-employed,166043.88,21389.72,Education,574,12,Approved,2024-08-28
+be465957-ad07-4581-84e1-da7a14a2b4a8,Angela Medina,30,Other,Divorced,Master,Retired,60141.34,44943.96,Education,316,60,Rejected,2025-03-04
+668fda4b-b3a3-46bd-bdea-58fd8c8fa53a,Patricia Adams,30,Other,Single,Bachelor,Retired,59647.29,17617.11,Business,508,12,Approved,2025-05-16
+be1be279-d442-4158-ace1-f85a4f1dd949,Amy Mullins,30,Female,Widowed,Bachelor,Retired,141952.09,13356.72,Home,478,12,Rejected,2024-07-20
+76b3eeac-972d-41d6-bebf-5d76e99c6c53,Brad Weeks,49,Other,Divorced,High School,Salaried,110971.92,31651.9,Home,334,60,Approved,2025-05-18
+10b4958a-9d2f-42ef-b092-bd7628f6d446,Christopher Williamson,38,Female,Married,High School,Self-employed,103948.12,21720.98,Education,498,24,Approved,2024-10-11
+b72f206a-a4b3-495d-9a67-c6162d5e9239,Sheri Cox,24,Other,Married,Master,Unemployed,192262.43,25611.94,Home,670,12,Approved,2024-05-31
+78e2f4e7-a5e7-4a79-9686-8d9a942c497c,Christina Walker,57,Male,Single,Bachelor,Unemployed,20357.84,16184.95,Home,775,48,Rejected,2025-04-29
+ec3cb728-3a5c-4553-b6e4-31363846a684,Douglas Johnson,63,Female,Married,Bachelor,Unemployed,179123.35,15760.16,Education,677,12,Rejected,2024-04-19
+f195e42b-be92-44c4-968f-1d2212c95126,Joanna Thomas,52,Female,Widowed,Bachelor,Self-employed,54380.38,49828.8,Car,466,12,Rejected,2024-06-30
+57f0532e-e572-4130-82be-f030356be45c,Laura Ford,53,Female,Married,PhD,Salaried,121407.53,46120.44,Education,301,48,Pending,2023-10-26
+3bc56f0b-b9fd-4d42-8c6d-5e86b314f0b1,Dylan Gonzales DDS,25,Other,Married,Bachelor,Salaried,120045.17,7795.5,Education,822,24,Rejected,2024-06-08
+f9bbc611-bdcf-44d7-becb-27340c1d3dd9,Mr. Tyler Wilcox,55,Female,Married,High School,Retired,45696.78,45815.49,Home,384,60,Pending,2025-07-13
+e49188aa-9ea5-45f6-afdf-08745cf2ed49,Alexander Mckay,24,Male,Widowed,Bachelor,Salaried,74039.86,45933.96,Education,472,60,Rejected,2024-01-19
+12404a3e-c13b-4a50-95b4-fa0d1111fa35,Leslie Nelson,44,Female,Single,Bachelor,Salaried,65338.72,30016.27,Car,622,48,Rejected,2025-04-08
+8169a85d-555f-4999-b98b-b07fbf31db13,Kimberly Gilbert,26,Other,Single,Master,Unemployed,177773.37,9889.93,Personal,463,12,Rejected,2024-03-14
+fb0dd41a-4d7c-4f99-b1b1-5839ed32649c,Kayla Collins,21,Female,Widowed,High School,Retired,37718.53,15298.22,Personal,784,24,Pending,2024-01-12
+5ec47b80-f3d3-431e-ad62-7e5b1ed71815,Joy Gardner,51,Other,Widowed,Bachelor,Self-employed,51867.71,33029.76,Business,366,36,Approved,2023-12-24
+61cb8006-bc66-496e-8079-bb54ede96a7e,Michelle Bell,46,Male,Married,High School,Salaried,49116.42,39203.07,Car,556,60,Rejected,2023-09-06
+2c5feb35-c967-44b4-8c4b-f07472ba67db,Adam Cohen,62,Male,Married,Bachelor,Unemployed,115019.46,21070.96,Home,792,24,Rejected,2024-08-04
+e910912d-487b-4a94-9e37-d9d655ee8ce8,James Page,26,Other,Single,PhD,Retired,126343.37,16695.13,Education,317,60,Pending,2024-02-11
+d9c1766c-3f41-47af-b2e9-d57e8ca7f839,Judith Cervantes,21,Other,Widowed,PhD,Self-employed,142173.91,47964.87,Education,451,48,Rejected,2024-05-03
+b31230ab-d6e7-497a-92dd-f9e7184ecd66,Karen Proctor,39,Other,Married,High School,Retired,37324.68,49772.61,Business,524,48,Approved,2024-04-17
+10597594-57ae-4af4-be45-d804ce39010c,Jeffery Wilkinson,32,Female,Married,High School,Unemployed,159879.96,17209.05,Car,751,24,Approved,2025-06-16
+0223254f-f42e-45be-aa57-a4bae48bdd05,Christopher Baker,38,Female,Married,Bachelor,Salaried,62272.52,15705.84,Personal,811,48,Approved,2024-03-03
+49391300-43a4-4ec1-b8ad-95e8ade2a6b5,Mary Russell,23,Female,Married,Bachelor,Salaried,179131.18,36990.44,Home,594,24,Approved,2025-07-12
+81fc4416-9690-4a30-8946-4f530ffbb117,Juan Coleman,38,Male,Single,Bachelor,Salaried,60271.01,14104.78,Business,366,24,Pending,2023-12-23
+11f02c37-40e4-4209-982b-a57dda68c7af,Rose Solis,35,Male,Widowed,High School,Retired,162749.03,25498.52,Personal,301,36,Pending,2024-08-28
+7245d06f-3f79-415e-8110-f15819583eab,Angela Chase,48,Male,Married,High School,Self-employed,96802.97,49500.68,Business,392,60,Pending,2024-09-30
+813c5c39-0e65-49e2-8c6c-094886381f97,Catherine Black,54,Male,Divorced,PhD,Salaried,34636.32,37877.31,Car,331,12,Rejected,2023-08-17
+80702a22-3001-4db4-a30a-d0841d939ad9,Charles Montgomery,26,Other,Divorced,Master,Unemployed,162953.18,34485.93,Personal,566,24,Rejected,2025-02-15
+ddf93d6b-2449-482c-9616-18840307e5f3,Laurie Collins,31,Other,Single,Master,Salaried,91644.19,34600.47,Business,302,36,Approved,2024-07-27
+cd87b57c-38b3-458d-8348-53df1fab2fdb,Ronald Floyd,23,Female,Single,PhD,Self-employed,193874.29,15785.02,Home,339,60,Pending,2024-02-01
+e1382ae1-369e-4378-85e3-b27df3d0d87b,Cheryl Sanchez,46,Female,Married,Master,Unemployed,47821.58,23032.66,Personal,323,36,Approved,2024-03-02
+17578d7d-0ae0-4cba-bacf-f45aa3fbae56,Heather Kelley,54,Female,Single,Master,Unemployed,125230.42,27491.62,Education,368,12,Pending,2025-07-10
+d63d6d66-2e5b-41fe-8b07-ebbd763af443,Jesus Barton,58,Other,Married,Bachelor,Retired,118961.81,20649.32,Car,750,48,Pending,2024-05-03
+aba0a9aa-fba0-4e4d-9f6e-4edecb3b0732,Nicholas Brown,52,Other,Single,PhD,Self-employed,40227.86,21529.06,Car,841,24,Pending,2024-09-07
+cb7e1841-0a07-4bc6-bc4b-2c8bde71babd,Holly Webb,57,Female,Married,High School,Unemployed,91153.75,41224.86,Education,636,60,Rejected,2024-12-13
+04aea6a9-99c0-4ada-8edb-6e85bf47d52a,Jennifer Wood,55,Male,Widowed,Master,Unemployed,82495.82,26672.71,Personal,823,36,Approved,2024-10-13
+6b0a25ae-781d-406b-83fd-31306973addf,Kayla Douglas,43,Male,Divorced,Master,Unemployed,196481.06,43927.07,Business,663,24,Pending,2023-12-11
+5aca62ba-2365-4a77-9441-31531e58e812,Dr. Randy Anderson,51,Female,Divorced,Master,Self-employed,173322.66,31006.96,Personal,609,36,Pending,2023-12-11
+4adac814-86a7-4208-8e58-967218b02e94,Joseph Myers,23,Other,Married,Bachelor,Unemployed,152224.37,38079.06,Home,313,12,Approved,2024-04-20
+8da9a1d4-9e70-4d28-8fff-cc192a87950f,James Gallagher,47,Male,Single,High School,Self-employed,74473.1,27663.62,Home,461,12,Approved,2025-01-06
+9c9f682a-8524-4f76-b829-e99c5d73865f,Jennifer Gonzales,21,Other,Single,Master,Retired,112011.38,37741.81,Personal,741,12,Pending,2024-11-20
+49bf26f1-4957-41dd-9f2c-a8ad1586847c,Joseph Jordan,64,Female,Widowed,PhD,Salaried,71759.37,24281.51,Business,477,36,Rejected,2025-08-03
+c58285e2-05ef-4ad5-9aa4-fd3481de6c56,Ms. Mary Howard,50,Male,Divorced,Master,Unemployed,198062.5,8106.01,Personal,827,24,Approved,2025-06-30
+ffc2a09c-0ff1-4d45-aa2e-d19be13090e6,Makayla Gonzalez,45,Female,Married,Master,Unemployed,142129.03,12279.16,Car,650,24,Pending,2023-08-23
+130c6ed1-8b5e-4eb9-99f3-cefb5a562d99,Regina Garcia,44,Other,Married,Bachelor,Salaried,76915.24,40825.31,Education,506,24,Rejected,2024-06-10
+af251c8d-1a32-49ce-9d77-0fece88eb7cf,Kevin Flynn,24,Female,Divorced,High School,Salaried,178185.22,24886.48,Business,380,36,Rejected,2023-09-09
+d5c489f2-b069-487d-a8c6-8d0c127c91a1,Danielle Martin,49,Female,Married,Bachelor,Self-employed,89058.8,43320.79,Home,696,36,Approved,2024-12-13
+5652f33c-1b57-4b00-aa99-a8baba3b51ea,David Rowe,45,Female,Single,PhD,Retired,42467.15,31928.77,Personal,453,60,Rejected,2023-09-11
+0507d824-9e76-4c6f-8c6e-6afdd60a557b,Brent Pena,61,Male,Single,Master,Salaried,166086.8,43657.35,Education,600,24,Pending,2023-12-28
+b6e49878-10c0-475e-8052-a7e699171c01,Kelly Hicks,28,Female,Divorced,Bachelor,Unemployed,132119.05,27611.16,Car,574,24,Approved,2023-11-26
+e1627dd8-71cd-4886-ba6c-03ce42b99726,Donald Raymond,60,Female,Divorced,PhD,Retired,181220.98,40405.6,Business,592,48,Approved,2024-10-11
+6fb60aa2-d404-459a-8a3b-3848d5f82bc1,Levi Solis MD,51,Male,Married,Bachelor,Retired,131208.66,47796.2,Car,823,60,Approved,2024-06-03
+dd48f1ce-8d45-4cd9-8dac-b493fd53a5ce,Nathan Thompson,37,Female,Widowed,Bachelor,Salaried,161280.5,33542.48,Car,679,24,Rejected,2023-09-29
+3ecd0f12-8f01-4725-aa85-eacaf3370997,Christine Mason,32,Female,Widowed,High School,Retired,32928.23,36568.93,Home,349,36,Rejected,2024-02-06
+00e156dd-a2a8-476f-b46b-06dfddb69611,Linda Thompson,31,Female,Single,Bachelor,Self-employed,186950.56,43031.15,Education,475,12,Approved,2025-06-08
+ffa52f04-031b-475c-bbed-9fe6d6333dd0,Stanley Stanley,21,Male,Married,PhD,Self-employed,171721.68,5712.47,Car,581,12,Pending,2024-12-28
+a1f87b5f-fb48-4bd3-8746-a3a6b4291db6,Michelle Smith,55,Other,Married,High School,Retired,185902.82,7306.93,Home,605,48,Pending,2024-10-23
+929a1042-ac36-4eb4-9554-c398355913b2,Mrs. Julie Little,26,Other,Widowed,High School,Retired,38197.97,31092.65,Personal,683,24,Approved,2024-01-02
+cbd2fd9b-a31c-4814-b6b9-16fa8181e9ad,Zachary Madden,31,Male,Married,Master,Retired,31154.09,39185.33,Home,750,24,Pending,2024-03-11
+94cdc75a-57ae-41f6-9cee-218dd0b3c714,Rachael Wilkerson,26,Male,Divorced,PhD,Salaried,109282.84,12835.03,Car,446,12,Approved,2023-09-13
+33359575-ae85-4d3d-b836-92fb8c769c5a,Alexander Calderon,58,Male,Divorced,High School,Retired,74542.87,28415.59,Car,706,48,Rejected,2024-11-13
+ec2501c8-246d-49b7-9104-cc794d2c9586,Cynthia Cobb,51,Female,Divorced,Master,Salaried,26328.09,19655.15,Education,689,36,Pending,2025-07-24
+8e6d55ba-efe2-4566-ba2d-a529a2084a3a,Mrs. Cynthia Garcia,55,Female,Widowed,PhD,Unemployed,131687.41,11570.68,Home,723,12,Approved,2025-06-02
+45bfc498-a277-4a59-88ed-45f5dc39642a,Michael Hall,59,Female,Single,PhD,Unemployed,189346.65,14715.04,Business,392,12,Pending,2025-01-03
+c3d7437c-c357-4431-8c82-61481d83d56d,Brianna Romero,38,Other,Divorced,Bachelor,Salaried,83499.12,48727.48,Car,306,48,Rejected,2024-03-07
+d0aacc8a-3864-4c6e-8398-4a00616c6539,Patrick Hampton,63,Other,Divorced,High School,Salaried,140390.58,47701.13,Business,639,36,Rejected,2025-07-22
+a48c3369-4a62-4d63-a316-d16371659cb5,Christopher Douglas,54,Other,Married,PhD,Unemployed,185019.19,39875.67,Education,466,12,Pending,2024-05-06
+ecc889de-cc9f-4a20-ad19-63e757aa83f1,Mark Mitchell,35,Other,Single,PhD,Self-employed,51594.35,31815.48,Education,643,24,Pending,2023-10-20
+edbe7dea-1a38-4403-a6a8-28e9cb365d6e,Samuel Flores,63,Male,Single,Master,Retired,116073.9,42800.84,Education,372,24,Rejected,2025-04-04
+fc36f169-e3aa-4fb2-990b-9c4af9e710e2,Sandra Guzman,52,Female,Widowed,Bachelor,Unemployed,146363.12,8988.22,Personal,456,60,Approved,2024-12-14
+11fb3e5b-c910-4b0f-bd3b-8d54e898cf19,Monica Smith,23,Other,Widowed,Bachelor,Retired,126173.5,9908.02,Business,641,12,Pending,2023-11-09
+a8c6a62f-a364-496c-90c8-1e446d9707c2,Karen Wong,52,Male,Divorced,Bachelor,Retired,148968.65,30028.63,Business,717,24,Rejected,2023-08-04
+71b0e009-c195-4f94-9ee6-edbedb457736,Angela Patton,54,Female,Single,Bachelor,Self-employed,72053.51,21609.18,Home,758,36,Approved,2023-08-05
+1de15b36-26ff-4515-87f7-7af2dcc6ca77,Amanda Hardy,38,Other,Single,Bachelor,Self-employed,84512.8,31343.54,Home,451,12,Pending,2024-11-20
+f568d51e-85f8-4413-a87c-ec69f7c751af,Elizabeth Johnson,36,Female,Single,Master,Self-employed,132753.79,34864.46,Personal,686,48,Rejected,2023-08-28
+e5b56bcf-7dbb-4b37-be16-f210280f490b,Daniel Blake,51,Male,Single,PhD,Retired,194062.69,27402.58,Education,824,24,Approved,2023-12-28
+7fdf8085-4f0f-4d5c-977d-a932c099c01f,Lori Gonzalez,59,Female,Married,High School,Salaried,66790.88,21456.19,Car,771,60,Rejected,2025-07-21
+48ddf48e-14b5-40fc-ab26-fba226ed1c95,James Jones,44,Female,Divorced,PhD,Salaried,75341.52,29195.7,Business,459,12,Rejected,2025-02-11
+0ace5b2d-87f0-4630-8cec-136bd62b4915,Brian Hill,60,Female,Single,PhD,Salaried,189659.18,17822.5,Business,735,12,Pending,2024-12-05
+ea917d20-95a2-438a-8aa3-bc0184bc2426,Melissa Torres,30,Female,Divorced,Master,Unemployed,44319.91,32258.48,Car,826,36,Approved,2025-03-21
+6f839298-40fd-4e46-8b18-e63090eeba99,James Poole,53,Other,Divorced,Bachelor,Unemployed,110495.23,31750.64,Car,541,24,Rejected,2025-07-25
+12ae50b3-9bfb-4266-842e-ac8ac4309455,Kenneth Rodriguez,57,Male,Married,High School,Unemployed,192480.61,43811.27,Car,729,60,Approved,2024-10-16
+1e1a7938-ab78-44d3-88c4-1179a4d11d5b,Mandy Smith,63,Other,Widowed,PhD,Unemployed,80396.78,46798.01,Car,518,24,Approved,2023-08-25
+d94d1074-93ac-4818-9220-7750cc930fe5,Veronica Williams,23,Male,Divorced,High School,Self-employed,185301.19,12144.86,Personal,381,12,Pending,2023-12-11
+436af1d0-e5ac-464a-81a1-6b323b823611,Kimberly Thomas,65,Female,Single,Bachelor,Self-employed,80146.84,28561.26,Car,685,36,Pending,2024-12-03
+a4a8aa6f-174f-453a-9608-9f09d8095137,Jessica Baker,64,Male,Divorced,High School,Self-employed,161734.49,39231.52,Home,726,36,Rejected,2025-02-04
+1e4f2280-e937-4acb-a2ac-415fdde3f9f0,Michael Bailey,38,Other,Married,Master,Unemployed,110130.9,28144.16,Personal,355,24,Pending,2023-12-23
+0919f520-58b7-4ca8-986b-3dd5cf0a1936,Suzanne Duncan,53,Other,Divorced,Master,Retired,111134.3,13475.11,Education,566,36,Rejected,2024-02-27
+36867323-7871-4d2e-b7cf-98f1e25c3a5f,Peter Nelson,28,Male,Divorced,High School,Retired,47442.29,8345.22,Car,771,60,Approved,2024-07-02
+eb30f1d1-213e-4a47-a462-06d5b367a301,Miguel Bullock,34,Female,Single,High School,Retired,122445.85,5891.07,Business,510,48,Pending,2025-02-05
+2f8018d7-c252-4018-9551-8b13d65a7af6,Megan Glover,54,Female,Married,High School,Salaried,126402.96,26947.82,Personal,509,24,Approved,2023-09-17
+a00d77db-bb37-46b9-a89c-b3239e56a392,Jay Beard,44,Female,Married,Master,Retired,176279.66,36852.26,Home,845,36,Approved,2025-01-24
+0735eacb-4aa5-47fa-a035-201164791133,James Briggs,64,Female,Single,Master,Unemployed,195420.71,19932.25,Business,560,24,Approved,2024-01-09
+3995119d-e245-448b-bce4-71410b4dacd9,Jessica Guerrero,38,Male,Single,High School,Salaried,183459.85,17906.55,Education,583,36,Rejected,2024-09-03
+a756cd56-caf1-470d-bdd9-f587a704d0b9,Cheryl Downs,37,Other,Married,Bachelor,Unemployed,102690.5,18745.89,Business,346,60,Approved,2024-09-04
+ba9791b6-8c54-4ea7-be7b-0da35c4efb6a,Karen Hawkins,47,Female,Single,PhD,Salaried,139254.19,39729.43,Home,568,36,Pending,2025-01-25
+aef55ef4-ce42-49d3-b45d-7afbd25be412,Kenneth Wilson,29,Female,Divorced,PhD,Unemployed,163119.13,39277.0,Education,501,36,Pending,2023-12-17
+d764b3b8-5383-4acb-b91b-28a60e11c2ef,Rebecca Williams,23,Other,Single,Bachelor,Salaried,84425.61,36417.6,Business,823,36,Rejected,2024-02-10
+09e82b56-0f24-4080-8eeb-258ca9dd0561,Miss Cynthia Powell MD,58,Male,Single,Master,Unemployed,98781.26,41088.61,Business,786,60,Rejected,2025-06-25
+ffb38deb-070a-4ba6-8b82-502ff6bc05d9,Heather Santiago,56,Other,Widowed,High School,Retired,164415.26,19851.13,Education,790,48,Pending,2024-06-21
+c79e3887-8929-43c5-94a6-1ae0444bb448,Michael Love,53,Female,Widowed,PhD,Retired,164025.5,47579.63,Education,451,12,Rejected,2024-04-02
+552d070d-03ea-4f2d-a450-64e99f2d25f2,Christopher Jackson,39,Female,Widowed,PhD,Salaried,126365.13,21851.32,Car,482,60,Rejected,2024-08-07
+b6a5c2ef-70c0-4ba4-bf24-5a35ee77d129,Melanie Gibbs,36,Female,Married,High School,Self-employed,156231.65,25455.83,Business,649,24,Rejected,2024-10-16
+d26bcf78-a422-49f5-8a9d-09f35b4eb0b9,Lawrence Hunter,50,Male,Single,PhD,Self-employed,70089.87,32009.65,Business,367,36,Approved,2024-07-26
+07544df6-8b15-435f-bc99-f34f64ec9635,Amber Thompson,38,Female,Single,PhD,Unemployed,71384.05,39467.61,Business,847,60,Approved,2025-01-14
+09b62e45-74d2-4c8c-a54e-b2d0fa37454b,Katherine Maxwell,54,Male,Widowed,Master,Salaried,119505.75,48151.6,Business,576,12,Pending,2023-12-04
+144ad805-f378-40c9-b53b-c91e777bb49d,Laura Collins,65,Male,Divorced,Master,Self-employed,153225.38,40344.52,Car,630,48,Rejected,2024-01-03
+3fda0b40-37b1-43ce-8a9d-72dc64631137,Brian Acosta,64,Female,Single,Bachelor,Salaried,86896.7,25007.36,Business,666,48,Approved,2024-09-09
+06807fb6-cdfb-437a-9ab1-45ef487dbdd2,Michael Lester,26,Other,Single,Bachelor,Salaried,140976.21,18454.29,Car,520,48,Rejected,2024-03-15
+1f4d22a5-38a2-40e0-90be-81cab123ef07,Timothy Thomas,45,Other,Widowed,Bachelor,Retired,63711.61,8451.41,Education,564,48,Approved,2024-04-12
+0966217c-824f-4083-8eee-54cb1cdb3d59,John Garcia,29,Other,Widowed,High School,Self-employed,58558.21,43592.54,Education,548,48,Rejected,2024-12-27
+7faf3a50-2367-407e-9e6e-e1e3aab893c2,Natalie Stewart,29,Female,Single,Master,Retired,173248.95,25585.53,Home,629,60,Rejected,2024-11-11
+4374c870-e8e4-4c96-a4e2-22db48452076,Jason Pollard,56,Other,Single,High School,Self-employed,156421.41,24866.19,Car,797,60,Approved,2025-06-11
+b8196567-93e2-4433-895f-c0e23628bbfc,Mrs. Alyssa Moody,61,Other,Widowed,High School,Retired,81143.82,20406.57,Car,447,60,Pending,2024-06-30
+c07dc450-a7f4-4fad-9615-6d229f7be3a7,Jay Sherman,29,Other,Single,High School,Retired,154065.05,26142.96,Personal,322,48,Pending,2024-11-18
+3279bc19-19ed-4704-8e2f-8530fbb23473,Kelly Anderson,29,Male,Divorced,Master,Self-employed,44863.0,46243.71,Personal,795,24,Pending,2024-05-13
+89eb31bc-202c-4496-b13d-110a60e61c1b,Tammy Lane,51,Male,Widowed,High School,Self-employed,139522.94,36484.6,Education,692,12,Approved,2024-05-13
+f3d37280-e5c7-4cb9-ad3b-c79d1486f635,Randy Lawrence,32,Other,Single,Master,Self-employed,81417.84,7836.98,Home,557,24,Pending,2024-04-20
+598e4a23-57b4-4725-b9c6-61560f9b1789,Daniel Odonnell,62,Other,Married,PhD,Retired,150776.08,18247.4,Personal,835,12,Pending,2024-09-22
+81add584-ab82-4c5e-9254-2ec777687f41,Lori Ware,38,Male,Married,Master,Salaried,84931.52,19124.7,Car,818,36,Rejected,2025-07-22
+03e0c263-e858-42aa-a1da-67c077bddacc,Diana Smith,64,Male,Married,Master,Salaried,103373.22,5671.19,Home,727,60,Pending,2023-09-13
+65063eef-0c64-4bc1-a8ac-6fdfff87ea2a,Brittney Ray,30,Other,Widowed,High School,Self-employed,84826.11,49791.15,Car,700,24,Pending,2025-04-04
+cd0308ac-fe2d-48fe-92b2-2c1c35d9fff0,David Turner,35,Female,Single,Bachelor,Retired,181523.02,16406.07,Home,623,60,Approved,2023-10-24
+6690e2e7-5cfc-4684-becb-3707d6974a46,Shawn Olson,46,Female,Single,High School,Unemployed,63757.54,7311.02,Home,643,12,Pending,2023-12-09
+9224be47-d676-4ca1-8293-8de247d89677,Kevin Hensley,50,Other,Married,High School,Self-employed,95892.76,8636.52,Car,449,36,Approved,2024-04-10
+ea36a420-9d40-491b-9a15-1e3d97efef10,Christopher Williams,31,Other,Divorced,Master,Self-employed,179036.13,11033.46,Home,634,12,Approved,2025-04-28
+275543b7-eb9d-45be-8029-4025a2c81a39,Walter Rogers,53,Other,Divorced,Master,Retired,150752.24,22340.16,Education,657,60,Approved,2024-04-20
+0fede613-fcaa-46f9-ba65-a25086f93071,Angela Thomas,41,Female,Widowed,High School,Self-employed,183390.1,15422.33,Car,713,48,Approved,2024-01-20
+9d628fc7-398a-438f-9222-ac272aacc4f8,Timothy Morris,36,Other,Single,PhD,Self-employed,60925.63,49438.24,Home,580,12,Rejected,2025-07-18
+2162883e-3492-4472-b357-8075cf9123f7,Megan Jones,50,Female,Divorced,Master,Unemployed,153503.68,13898.91,Education,838,48,Pending,2025-04-20
+6daa23c3-8837-4f61-811e-296d0de65142,Brandon Hopkins,24,Male,Married,Bachelor,Unemployed,131365.39,34650.52,Personal,793,48,Pending,2025-08-03
+7248d258-0603-4a84-83e2-930a5884e285,Kevin Jones,31,Male,Single,PhD,Self-employed,89917.82,16713.37,Business,615,60,Rejected,2024-07-06
+955afe52-fa81-40f3-afb4-f4738cac584b,Jill Rivera,36,Male,Married,High School,Retired,50564.91,49530.31,Car,747,36,Approved,2025-03-11
+37f22ec7-c9b8-4586-9b74-f732b0b38292,Maria Moore,40,Other,Single,Master,Salaried,139530.78,16997.99,Business,714,60,Approved,2025-04-05
+98ebc4a0-64ab-4f67-b932-992e5d4ae5e4,Ashley Zhang,22,Male,Married,High School,Unemployed,75729.15,42052.09,Car,710,60,Rejected,2025-03-27
+d831a62a-f0c4-40d0-ab9a-aa8b1b2bed93,Sean Alvarado,27,Male,Widowed,PhD,Self-employed,73475.82,15200.88,Car,718,60,Approved,2025-03-05
+612dff03-ec43-4a04-aa43-c80afd7af219,Jonathan Gonzalez,40,Male,Single,Master,Unemployed,171417.19,37850.58,Education,434,36,Rejected,2024-01-03
+383a99e9-71ef-44d9-b3c3-cc3d131a0761,Jeremy Peterson,62,Other,Single,Master,Self-employed,63729.87,34239.33,Personal,485,24,Rejected,2025-06-12
+3f0dc176-a16a-49d6-82f2-7dfcbb4d36f6,Jennifer Perez,31,Male,Married,High School,Unemployed,131051.16,8605.25,Home,505,60,Approved,2023-08-29
+05d05b2a-20f4-4d9b-80c0-9168cb3d6fdf,Christopher Wells,42,Female,Single,Master,Self-employed,39889.03,42671.14,Business,545,48,Rejected,2024-05-21
+3c780d49-73dc-4634-9027-462e548b9688,Kevin Powers,34,Other,Divorced,High School,Unemployed,191549.21,8153.25,Personal,643,60,Approved,2025-07-06
+8197bedd-ac3f-4cbd-8129-c107a9e7628a,Jonathan Riddle,25,Female,Widowed,High School,Unemployed,147847.73,44619.71,Personal,849,24,Approved,2025-06-17
+10f60a14-72e7-47e0-952a-33539eed39c6,Natalie Edwards,31,Female,Married,High School,Salaried,20977.84,33513.22,Car,524,60,Approved,2024-11-21
+77e29b68-96ee-424a-bf2b-568dc7191ac8,Jennifer Nunez,33,Female,Married,Master,Self-employed,144580.08,24244.64,Car,445,48,Approved,2025-05-08
+fd9404c7-3634-43f6-9c05-1ebc508cc7f2,Raymond Nichols,65,Other,Married,High School,Self-employed,82108.44,18630.83,Car,593,24,Rejected,2023-08-10
+880540a2-73fe-439f-9d99-748dc926364b,Bryan Dominguez,23,Female,Single,Bachelor,Retired,110951.3,13095.97,Home,596,36,Rejected,2025-06-09
+b1342616-7102-436c-894a-4a6d56c918f0,Trevor Newman,48,Male,Divorced,PhD,Self-employed,127737.71,24144.96,Personal,341,12,Rejected,2024-01-02
+64cc1107-b3d5-48d4-8e28-3d63c8d6f141,Nicholas Norman,23,Male,Divorced,PhD,Unemployed,44353.43,20757.65,Education,425,36,Pending,2024-05-05
+a5e712e6-94ad-4bcb-92e0-5d3ef3b9e3c9,Ronald Fisher,35,Male,Divorced,Bachelor,Retired,180577.23,33776.36,Home,440,24,Rejected,2024-03-30
+f8b5a093-1328-46cb-a9e4-b8b09f235976,Sarah White,32,Female,Widowed,High School,Salaried,187140.93,43103.37,Business,524,24,Rejected,2024-09-25
+70300ef2-e6be-487e-bf88-378b0c2999f9,Zachary Garcia,65,Other,Single,High School,Self-employed,52684.25,20448.37,Business,321,36,Approved,2024-05-04
+51b13566-c9d5-497c-a8fa-cacf123cb29c,Michael Moses,46,Male,Widowed,PhD,Self-employed,178650.3,15200.42,Car,718,60,Rejected,2025-04-09
+c7b76516-1a90-437d-8e4a-d4a10636f4a0,Robert Harper,30,Male,Married,Master,Retired,198596.69,13880.7,Car,368,12,Pending,2024-09-30
+94a6b17f-ce79-443c-a783-3bf796934b3e,Amy Johnson,49,Male,Widowed,PhD,Salaried,40283.35,32789.31,Car,342,24,Approved,2024-07-27
+dfdbea0f-8cb2-4ec9-9224-4093e5722701,Ryan Rogers,38,Female,Married,Master,Self-employed,197403.89,14156.41,Business,423,24,Approved,2023-10-29
+2901c4f5-78ab-4b05-9c7c-75f36fb4ee84,Ashley Ward,46,Male,Widowed,Bachelor,Unemployed,82958.56,16257.1,Home,788,12,Pending,2024-03-20
+c44191c8-0481-41a3-ac0f-fcb19cfbc737,Jose Reed,48,Other,Married,High School,Unemployed,114910.38,7589.57,Car,657,48,Rejected,2024-11-30
+dc4facce-4148-436a-b279-17c7df741e8e,Rodney Romero,43,Other,Widowed,High School,Self-employed,71076.06,22848.61,Personal,634,24,Rejected,2025-07-12
+651b98f2-0201-4f6a-8bc1-68934c32a30b,Victoria Edwards,33,Female,Widowed,Bachelor,Self-employed,31809.54,7574.52,Business,571,24,Approved,2025-06-19
+c80d2031-4df8-417c-bd71-b5446c36594e,Courtney Smith,57,Female,Divorced,Master,Unemployed,184545.75,7213.88,Personal,640,60,Approved,2024-03-28
+9b5423f8-6228-4239-ab48-6cdf97a6d40f,Lawrence Bradley,42,Female,Widowed,Master,Self-employed,144294.89,16998.52,Education,436,12,Pending,2024-01-28
+5d8000a5-92ba-4384-a330-150452204e5c,Patrick Newton,49,Female,Widowed,High School,Salaried,172276.29,31742.51,Personal,335,60,Approved,2024-06-01
+d23be851-7be8-4e56-8545-ea2b06797aa9,Andrea Tran,45,Male,Divorced,Master,Retired,180775.44,19727.32,Home,418,48,Pending,2023-08-27
+7ea651b3-3394-4091-bbdc-8ca165170407,Heather Cain,22,Other,Single,High School,Retired,115541.02,36214.64,Personal,492,60,Rejected,2024-10-11
+77ae4b5b-efe4-46d0-ad01-386ffe1ad5ff,Sierra Olson,62,Other,Widowed,High School,Salaried,105351.59,17137.19,Car,397,24,Rejected,2024-08-19
+8bf03ea8-1f22-4258-9c2e-a4b9dad0ea1e,David Johnson,47,Male,Widowed,High School,Salaried,37747.19,44735.48,Home,608,60,Rejected,2023-08-21
+e15a6d81-ea7f-4cfd-8c1a-8edb558b0dc3,Rachel Marshall,41,Male,Divorced,PhD,Unemployed,28198.62,15438.24,Business,524,24,Rejected,2024-02-25
+9e51dad1-de02-43bf-9cb4-5b6b88ae6351,Janet Finley,38,Female,Married,Master,Self-employed,110184.31,23287.65,Business,586,24,Pending,2023-09-12
+6d9a6c43-184a-40c9-96b6-2bf669172113,Sabrina Wood,58,Female,Divorced,Bachelor,Unemployed,116253.16,32635.88,Car,473,24,Pending,2025-05-26
+817b706c-f40c-4f8c-8ce7-4642fdf8fbb5,Charles Allen,23,Male,Married,Bachelor,Self-employed,102593.97,12759.11,Business,711,24,Approved,2025-06-03
+a9d08497-e6a8-4242-9439-3fb70d076d96,Christopher Hart,30,Female,Divorced,Bachelor,Retired,81582.74,13685.41,Home,494,12,Approved,2023-11-19
+4c2672bc-b95c-492d-a295-d2d97d6af371,William Brock,54,Other,Single,Master,Unemployed,192270.93,27432.39,Education,668,36,Pending,2024-07-01
+29b8ab4e-40c0-4e08-92c2-aa7f63d2831d,Catherine Johnson MD,37,Male,Married,PhD,Retired,101195.32,42106.48,Business,350,12,Rejected,2025-02-01
+6651e5a5-bd49-4b83-bc7b-46e31e1d3bf0,Allison Jackson,53,Male,Single,High School,Unemployed,162834.58,36711.47,Education,629,12,Rejected,2025-04-06
+148b6718-09cb-4425-98a2-c988d9a4f8db,Karen Lewis,57,Female,Divorced,High School,Salaried,53004.97,41142.17,Personal,595,48,Pending,2023-08-27
+adf2e4e3-82c8-4e9c-a7a4-970f30413849,Amanda Garcia,45,Female,Widowed,Master,Retired,141659.35,10886.99,Home,598,24,Pending,2023-11-01
+7c072a4e-3a49-4a4b-abcf-a4e6c7053a06,Dana White,52,Male,Single,High School,Retired,31264.27,38044.39,Business,802,60,Rejected,2024-07-03
+747ff9cf-a584-469f-87c1-9dd99f1eac6e,Tyler Barnes,22,Other,Widowed,High School,Unemployed,57017.55,18972.04,Education,678,24,Approved,2024-11-18
+f99f0325-7bfb-4d85-8078-5a8f968591dd,Thomas Nguyen,25,Male,Single,Bachelor,Self-employed,79163.36,18321.7,Education,302,24,Rejected,2025-04-29
+1ac387fc-298b-4bbc-801a-a978c94fa83b,Stephanie Cunningham,47,Other,Widowed,High School,Retired,181910.21,26772.54,Business,345,24,Approved,2023-12-20
+dc09fa94-7185-48f7-9f18-76a8589736fe,Scott Zimmerman,37,Female,Widowed,High School,Unemployed,64200.58,13319.58,Personal,776,24,Rejected,2024-06-13
+82a37e40-0ced-488c-bf35-9c731d22a7b9,Timothy Williams,50,Other,Married,PhD,Unemployed,188274.03,46267.45,Car,396,12,Pending,2025-04-25
+4875db06-c658-4848-9787-361ebb5c35a1,Johnny Shaw,55,Male,Widowed,Master,Retired,82922.85,31362.4,Education,342,24,Approved,2023-08-14
+ec9419e7-1cba-46ef-b55c-c6098d6679e9,Andrew Horton,50,Other,Widowed,PhD,Unemployed,47307.83,42685.08,Education,411,60,Approved,2025-02-11
+618da050-82e4-4509-965c-c8166b2501ff,Stephanie Singh,37,Male,Widowed,High School,Unemployed,86381.58,39776.44,Car,512,60,Pending,2023-09-03
+e1cdb89c-6683-426e-9335-19ec32a77dda,Tracey Wilson,21,Male,Widowed,Bachelor,Salaried,37308.05,28074.88,Business,582,24,Rejected,2023-12-19
+655d3e2c-c91a-4af4-886d-1100f92378da,Matthew Tucker,30,Female,Married,High School,Unemployed,51356.6,27770.54,Home,499,24,Rejected,2024-07-16
+a271bb71-e915-4b1b-b2f1-e20b368a5775,Jared Nelson,54,Male,Single,Master,Self-employed,92375.52,47350.05,Business,483,24,Pending,2023-11-05
+27673527-3ae7-4618-82d6-67bec90b92b0,Michael Hill,37,Male,Single,Bachelor,Self-employed,47014.29,28426.58,Education,338,36,Approved,2025-01-08
+ef4bdea4-727f-4cc6-9e5b-8c557246ff0a,Deborah Smith,49,Other,Married,Master,Self-employed,75566.18,32136.55,Education,520,48,Pending,2024-05-05
+d8be8d35-c9c5-4a1f-9ec1-56ce0f5f6b1c,James Klein,46,Male,Divorced,PhD,Unemployed,100970.1,12700.28,Car,404,36,Approved,2025-07-23
+0e3e0bf7-d513-48fc-91cd-68f94614c821,Jessica Lee,53,Female,Single,PhD,Unemployed,50797.4,16537.65,Car,497,60,Pending,2024-12-20
+484397e8-a574-4110-9f57-f527355f0a11,Julie Cardenas,31,Other,Widowed,PhD,Self-employed,198019.24,12069.41,Education,789,24,Approved,2024-10-22
+6569eee9-ed8f-4080-8540-c9de271daef5,Gary Gallegos,58,Female,Divorced,PhD,Self-employed,78384.64,44228.79,Home,536,48,Rejected,2025-01-06
+352c5af8-ee9e-4b33-9ff2-c80da3b410d7,Timothy Wright,63,Male,Married,Bachelor,Retired,150678.61,19117.45,Home,656,24,Rejected,2024-11-23
+cae3077c-cd20-4434-be18-dbd99732b858,John Peters,21,Female,Single,Master,Self-employed,81182.64,44375.27,Car,719,24,Pending,2024-09-28
+879becc6-9b16-4f7a-b540-3a32ffc397c3,John Gibson,32,Male,Married,Master,Salaried,117253.56,46643.76,Education,466,60,Approved,2023-09-18
+dbe16262-53f7-4d41-bd30-597a1044841e,Kristen Edwards,48,Female,Widowed,PhD,Self-employed,175670.19,28617.1,Personal,505,48,Rejected,2024-11-21
+2e56fefe-893a-45a7-bed0-8a44b1712f2c,Trevor Johnson,23,Other,Single,Master,Unemployed,28511.07,13513.12,Car,703,60,Rejected,2024-06-20
+92e439b4-d270-40d4-9b18-c64f28276cc1,William Rose,56,Female,Single,High School,Unemployed,20149.34,28053.7,Education,390,24,Pending,2024-12-24
+147c38d5-052e-4a6f-8d0f-b46c6f7d7043,Thomas Marshall,62,Male,Married,Bachelor,Retired,111583.6,37107.77,Home,543,48,Approved,2025-06-04
+95617bbf-91ad-4603-ad46-16186cb61470,George White,34,Female,Divorced,Bachelor,Retired,127522.92,14364.05,Car,507,24,Approved,2024-08-17
+ca6b2ad0-8551-4244-af9d-aff7d81139d5,Janice Newman,26,Other,Divorced,Master,Self-employed,159204.79,45283.39,Car,736,36,Approved,2024-09-18
+793278c8-9918-4e97-8cf8-6d23e7f1a206,Henry Smith,56,Female,Divorced,PhD,Self-employed,150570.55,30572.18,Car,642,24,Rejected,2024-01-07
+cb6d2641-de3b-4c0a-8cdf-c3e05431d635,Matthew Ball,26,Male,Married,Master,Salaried,106854.61,10734.69,Home,443,12,Rejected,2024-06-05
+0cc92885-6de7-4499-b83d-2e3f59aa85c6,Jill Duarte,21,Male,Divorced,PhD,Retired,180697.05,16284.13,Education,302,36,Rejected,2024-06-25
+4374c621-3255-42c7-aa76-f850a0d98f12,Breanna Holmes,61,Female,Divorced,Master,Self-employed,49952.05,18799.55,Education,401,48,Pending,2025-03-14
+fdf80c7e-f0c9-41c3-8700-abf0771a9714,Mark Holmes,56,Other,Single,PhD,Unemployed,120346.83,23108.52,Home,322,36,Pending,2024-08-16
+89c35c37-1043-467c-ab6c-c88024241f46,Kevin Rose,39,Other,Divorced,Master,Salaried,75526.79,48433.81,Education,521,12,Pending,2025-02-09
+8072de04-4d7c-4d82-a7c1-92cc6fceb0e1,Vincent Higgins,50,Male,Divorced,High School,Self-employed,168373.22,17913.09,Home,433,12,Approved,2024-05-12
+d0085103-a8bd-4901-a474-41306d1796fe,Jose Melton,58,Other,Widowed,Master,Self-employed,62040.1,38666.02,Business,647,48,Rejected,2024-10-13
+6f406d71-2c2c-433f-a234-79d68c92b2ea,Russell Hawkins,49,Female,Single,Bachelor,Self-employed,51022.83,31660.78,Car,730,60,Approved,2024-06-30
+00c78b6c-5fb0-4dc9-bf01-402e15e6eb96,Jacqueline Williams,28,Other,Widowed,Bachelor,Retired,40143.03,25015.34,Personal,556,24,Approved,2024-02-27
+0f3ac362-7d4f-4967-8bfc-632790d2f925,Timothy Munoz,31,Male,Married,Master,Unemployed,95042.3,10241.79,Business,362,12,Approved,2024-07-06
+fde67d97-be08-4526-8ab7-19659f11f721,Kayla Allen,45,Male,Married,Bachelor,Unemployed,92913.75,38368.8,Personal,492,60,Rejected,2023-11-27
+8adb6582-b4f5-489e-9c71-cf70b82aca4b,Daniel Hall,43,Male,Married,Bachelor,Salaried,117134.24,16694.67,Personal,845,36,Rejected,2024-07-29
+15d014cb-da27-477f-bcd9-ca26a2b70c68,George Bryant,37,Male,Widowed,High School,Self-employed,104312.33,48474.5,Business,467,36,Pending,2025-03-26
+ad02a0d4-f615-4277-9efb-c7a66dec6cec,Stephen Parker,55,Female,Single,Master,Unemployed,47179.4,11990.67,Home,389,24,Approved,2024-08-16
+652d7eeb-fc21-4a94-a6ee-c63d1076b236,Shawn Mann,23,Male,Widowed,Bachelor,Salaried,52518.98,40937.06,Personal,746,24,Rejected,2024-04-24
+c9563223-ccb5-4216-a94e-d4e3d4eec61c,Ashlee Colon,42,Female,Married,High School,Unemployed,179489.89,34993.18,Personal,789,48,Rejected,2023-09-23
+b345eb04-14b1-418c-bf7f-cb0a69c02b73,Holly Taylor,64,Female,Single,PhD,Retired,125603.58,33676.57,Education,708,48,Rejected,2024-04-01
+9fcffad4-467f-41a2-b166-01483339b1ef,Adam Skinner,35,Other,Widowed,PhD,Retired,181677.47,48571.24,Car,518,12,Pending,2023-11-22
+d17e2b2f-977c-4145-a12b-d23df5fc2d76,Edward Pham,60,Female,Widowed,PhD,Unemployed,162726.58,37413.83,Education,647,24,Pending,2023-09-07
+6661393c-8c4d-4fe5-b057-68d73b08d663,Karen Moore,51,Female,Single,High School,Retired,198212.6,7361.95,Business,536,12,Approved,2024-12-27
+303c8ed0-0fc8-444c-ade4-a6a04b045a01,Patricia Stone,65,Other,Single,PhD,Salaried,184300.12,8919.19,Business,746,48,Pending,2024-09-07
+ced94eda-9c85-41ea-913d-6106cdcebb31,Kristen Buchanan,44,Other,Widowed,PhD,Self-employed,181922.7,38390.38,Business,304,24,Rejected,2025-07-21
+b403bc45-0634-4b8b-88bf-45087f858a52,Mark Rice,37,Other,Married,PhD,Retired,46936.62,49413.27,Personal,553,36,Approved,2025-08-02
+39f8b10d-5898-4959-92db-9de5b96db98d,Jennifer Durham,52,Male,Married,Bachelor,Self-employed,75577.42,11989.52,Home,434,36,Rejected,2025-02-09
+032237b7-18fa-4f99-b7e8-08c7d0cfec09,Thomas Davila,39,Male,Widowed,High School,Unemployed,132424.63,5050.28,Home,339,24,Approved,2024-09-10
+fb0865bb-5195-47ba-ba69-d83e0127bb1f,Austin Cooper,61,Male,Married,PhD,Salaried,89992.89,49885.14,Education,722,48,Pending,2024-12-20
+fddab023-507d-4b2d-a950-ad48308a3e2f,Patricia Ballard,57,Female,Single,PhD,Unemployed,126401.26,46621.73,Business,621,36,Rejected,2025-03-06
+db05d242-36a2-44d9-8573-0d03d4ef48e9,Brian Henderson,47,Male,Single,PhD,Salaried,143393.3,8758.62,Business,460,48,Rejected,2024-12-21
+591f607d-bee8-4c70-baaf-6896806c38c2,Emily Rodriguez,26,Male,Divorced,PhD,Retired,84376.43,28082.0,Car,415,12,Approved,2024-05-02
+e1eaaa63-95f4-4b61-ab79-6b745d202eb3,Ariel Greene,47,Other,Married,Bachelor,Self-employed,30701.27,42741.32,Home,663,48,Pending,2024-09-26
+2d763819-be90-403b-b818-3c0d50a1e922,Julie Stein,46,Female,Divorced,PhD,Salaried,104942.04,11529.13,Business,827,60,Pending,2023-09-19
+eda86be8-ffa3-4856-948d-808b48f72f52,Jeffrey Thompson,22,Female,Widowed,Bachelor,Unemployed,144648.13,11583.88,Business,307,48,Approved,2025-07-28
+31fecfcf-5da9-4b1b-b59e-e4764fa369f3,John Williams,64,Male,Divorced,Bachelor,Self-employed,89724.81,10140.36,Business,661,24,Pending,2024-12-25
+e058ef6f-e43d-4048-a088-e74e45e726bb,Samuel Allison,23,Female,Divorced,Master,Retired,100729.38,21532.97,Home,491,12,Approved,2024-03-31
+7c1d8222-e866-4d23-84fe-806fd958cd6e,Christopher Smith,53,Female,Divorced,Bachelor,Unemployed,108611.84,43668.24,Education,644,24,Pending,2023-10-05
+d7793b4c-d31f-413c-86c5-4ebfda6d740b,Steven Green,24,Other,Widowed,PhD,Unemployed,158877.54,7943.73,Education,722,60,Approved,2024-02-25
+8fdeee49-3c72-4b33-a38f-1f9f225b5428,David Waters,60,Other,Married,Master,Self-employed,198432.12,27347.73,Education,334,12,Rejected,2023-10-18
+6053f8c8-f8d3-419e-8e5e-94cb12aea694,Kristen Ramirez,38,Female,Married,PhD,Unemployed,134519.51,17269.49,Car,775,60,Rejected,2025-04-14
+7a5a2108-1a04-4a66-b200-e47398bf65e1,Megan Holland,62,Male,Married,Bachelor,Self-employed,62757.79,36898.56,Personal,777,36,Pending,2024-03-09
+bfa62d95-aa19-4c6a-8383-58fccafcbad5,Jeremy Patterson,63,Female,Married,Master,Unemployed,86385.66,49128.39,Home,438,48,Approved,2025-07-15
+929be5c3-d8ed-4cc1-bb87-846e869f08ea,Jennifer Sandoval,64,Other,Divorced,Master,Self-employed,138008.33,7928.18,Education,489,12,Approved,2024-09-23
+2f78c05e-2f6d-4214-aa8e-1e3765b444f1,John Davidson,37,Male,Widowed,PhD,Salaried,80280.57,13806.34,Education,583,60,Rejected,2025-04-12
+7ec0149e-3186-4215-9dc2-0a4bfa1968f3,Bradley Garcia,22,Female,Divorced,Bachelor,Salaried,58917.4,12823.58,Home,331,24,Approved,2025-06-17
+e25ce942-37cc-4441-9231-508ee02ccb7b,Hannah Craig,53,Other,Single,High School,Retired,171883.42,26197.01,Personal,330,12,Rejected,2025-06-27
+00f52aac-7c77-4a69-8bc4-0769ebba7403,Beth Peterson,62,Female,Divorced,Master,Retired,67443.84,38056.21,Car,535,36,Rejected,2024-05-30
+868b9335-0713-4d35-b88b-fbb0af3b5494,Tina Turner,65,Other,Widowed,High School,Unemployed,152914.03,48560.9,Personal,434,48,Pending,2024-04-08
+b9140629-160c-4715-9c04-b8fe8c7202aa,Holly Allen,22,Female,Single,PhD,Retired,45785.79,14428.59,Business,556,60,Approved,2024-12-14
+b69f1971-b7a1-4aba-9648-5f8a5e2e4067,Tricia Holt,26,Female,Married,High School,Retired,161915.1,30980.69,Car,671,48,Approved,2023-08-15
+9d637907-de13-480d-a68d-4affd440df2b,Michael Freeman,45,Female,Widowed,High School,Retired,151744.09,10800.8,Home,617,12,Rejected,2023-12-26
+90f8810e-f471-46a6-b28b-deac530be481,Cathy Harris,42,Other,Married,Bachelor,Retired,51981.71,47525.08,Car,557,12,Rejected,2023-08-08
+2a9c073d-6b64-4993-839a-d89c76edfb09,Mark Miller,52,Male,Widowed,PhD,Retired,67236.7,33817.19,Business,827,48,Rejected,2024-05-09
+8be5d209-6767-4d52-96cb-1c63fcd49be0,Peter Rivera,55,Other,Divorced,Master,Retired,144193.13,30745.51,Home,333,36,Pending,2024-01-30
+cdd415fb-8fa6-4435-87ed-208ef1c44603,Sheila Walter,48,Female,Single,High School,Unemployed,153558.53,14978.03,Business,569,36,Pending,2024-07-28
+052cdd81-ae29-4b06-9eec-267c0820019d,Cynthia Clements,27,Other,Widowed,Master,Self-employed,143309.96,14587.13,Car,517,24,Pending,2024-03-20
+ee59fd0c-eac4-4b3f-b50c-8fb4beb00897,Felicia Freeman DDS,26,Male,Single,PhD,Salaried,53631.47,6020.38,Business,723,48,Pending,2024-04-02
+255baefb-f06b-49e7-9819-31fef8802032,Elizabeth Hampton,47,Male,Divorced,Master,Unemployed,142750.35,38447.6,Education,392,24,Pending,2025-04-12
+ded7d532-599f-4fd9-b976-f24d98f13fc2,Michelle Dominguez,53,Female,Widowed,Bachelor,Self-employed,90070.33,41891.57,Education,550,24,Pending,2025-07-14
+16620409-ebbe-4d39-8b96-7fd6425b9f3c,Julie Garza MD,41,Female,Widowed,PhD,Unemployed,117349.7,26030.29,Business,802,48,Approved,2024-09-27
+e982d4c1-1a8d-4536-b912-69376786b3af,Lisa Fitzgerald,44,Female,Single,High School,Salaried,155299.12,17069.22,Education,456,12,Rejected,2025-07-13
+dccd3b08-25a1-44b6-a6f3-4283efff2b9d,Michael Becker,56,Other,Widowed,Master,Unemployed,95545.03,38948.78,Car,663,36,Pending,2024-04-22
+354d69f3-0ca9-49db-9b72-242ea6b12ab6,Jacqueline Smith,54,Male,Single,Bachelor,Unemployed,121502.65,29629.06,Car,469,24,Rejected,2024-01-07
+487bdf1c-825b-4531-a1be-b758987e8ca9,Jessica Hubbard,39,Other,Single,Master,Retired,117243.48,13845.19,Home,647,12,Rejected,2024-02-20
+f3b7ba87-3649-404d-98b0-73b403146141,John Gomez,49,Other,Divorced,Master,Unemployed,89984.53,35776.72,Car,470,36,Pending,2024-05-04
+d5e5472d-6258-46c0-bf4f-281923f6df40,Ashley Knox,40,Other,Divorced,High School,Salaried,147164.64,29861.86,Personal,625,60,Pending,2025-07-14
+3859968c-3d5b-4b13-bf11-69f2a56b9101,Crystal Nelson,36,Other,Married,PhD,Unemployed,118977.58,47297.2,Business,572,48,Rejected,2024-09-05
+30e12f8e-f1ad-4ec3-9a71-13585b8a7984,April Bruce,23,Male,Single,High School,Unemployed,106752.38,42414.24,Business,423,60,Rejected,2024-05-19
+fa93f2f6-562e-4332-8318-74aacfc09441,Daniel Zamora,35,Female,Divorced,PhD,Unemployed,22328.04,45537.93,Car,360,60,Pending,2025-07-20
+92259e53-5464-4989-9677-358229a69cf3,Debbie Cantu,22,Female,Married,Master,Retired,72843.81,7788.1,Home,572,48,Rejected,2023-12-18
+d087addb-433f-4427-b6dc-8aae07689526,Kimberly Phillips,39,Male,Married,PhD,Retired,115910.3,16465.25,Education,622,60,Pending,2025-07-05
+855de851-d89a-4084-b630-4fc50240a996,Eric Ramirez,22,Male,Married,High School,Unemployed,137045.68,15752.4,Home,591,12,Rejected,2023-10-29
+8fc61e49-51a0-4dcb-9148-122cf937ab70,Melissa Rodriguez,60,Female,Widowed,Master,Unemployed,127762.26,20968.49,Car,581,12,Rejected,2024-09-15
+286a20de-1daa-429e-8ecc-705df2fd6300,Tara Taylor,46,Male,Single,High School,Self-employed,50199.69,43659.55,Business,716,48,Pending,2023-09-15
+0171484d-3189-4d27-9b52-fb2ca65490ca,Linda Anderson,25,Male,Widowed,Master,Retired,63052.32,26685.17,Business,579,36,Pending,2023-09-13
+fe9283b0-003e-4376-923d-d8f63ecabf24,Benjamin Thomas,47,Other,Divorced,High School,Unemployed,67797.74,23951.69,Home,827,12,Rejected,2024-11-28
+f7caca32-2548-4157-87f3-53416874899d,Kathleen Butler,21,Other,Single,Master,Salaried,71496.69,41504.23,Education,560,24,Pending,2023-11-14
+110853c7-eff1-4a12-9cef-2df4233c1ac1,Dawn Davis,26,Female,Divorced,Bachelor,Retired,168799.83,14446.24,Education,359,36,Approved,2025-02-13
+30bd6bc1-2bce-455a-afed-afff8e6ebaa4,Samuel Lopez,26,Other,Widowed,Master,Unemployed,156503.26,23207.33,Business,518,48,Pending,2025-07-21
+306ee1b0-4e0e-43be-bc13-f81c81144886,Tim Powell,51,Other,Widowed,PhD,Self-employed,141903.82,44652.45,Home,472,36,Pending,2024-01-28
+8dae8fc4-dfd0-499b-ad17-4ecc05c3755d,Samantha Stevens,28,Other,Single,PhD,Retired,50939.22,8448.26,Business,817,60,Approved,2025-07-16
+7458dc25-1d05-4605-8a47-c535f0a877b6,Johnny Harvey,31,Female,Single,Master,Self-employed,122878.99,9410.7,Personal,580,36,Pending,2023-12-08
+4abd4f49-a15d-454a-8212-5a760e3d67f0,Ronald Kelley,57,Other,Divorced,High School,Retired,36742.05,18079.14,Business,542,48,Rejected,2025-03-29
+8595f07a-a05c-4044-a8e0-a32952c87f0c,Margaret Richard,40,Male,Divorced,PhD,Unemployed,157477.47,41793.43,Car,591,24,Approved,2024-06-21
+70f167ab-1277-4b1f-aa9f-45c20299485c,Michele Evans,51,Female,Single,Bachelor,Retired,86124.69,19606.0,Education,661,12,Rejected,2024-01-01
+385768a2-0f9e-4818-a5ee-a92a3048881f,Heather Stone,34,Female,Divorced,Master,Self-employed,83773.98,35055.09,Personal,782,48,Rejected,2024-01-31
+f6926b56-335c-4edb-ae95-7ff6b4bc7186,Jacqueline Martin,60,Other,Married,Bachelor,Self-employed,66030.79,9762.0,Business,502,24,Approved,2025-01-19
+ca06d996-cbe3-4015-94b6-f8c0b6bcab59,Gary Moore,51,Female,Divorced,Bachelor,Retired,77458.78,6956.3,Home,349,24,Rejected,2023-09-28
+32383500-5db2-43b7-a37c-0feedc56fed4,Julie Wells,41,Female,Divorced,PhD,Retired,129717.81,26693.0,Car,326,60,Approved,2025-01-09
+b8e4592f-8139-4cac-a3d0-60f153a39b1e,Joshua Stevens,52,Female,Single,PhD,Retired,54898.82,40932.57,Education,693,12,Pending,2024-03-21
+c2d491a4-40dd-4829-8d4c-e506df4dc813,Jennifer Roberts,44,Female,Single,Bachelor,Retired,105565.35,10341.74,Home,531,12,Approved,2023-11-18
+a858a6e9-9d7c-4786-a73d-426019e82770,Jack Mitchell,25,Female,Widowed,Bachelor,Unemployed,120474.72,10385.55,Car,371,24,Pending,2024-09-04
+6dae0f54-424a-45bb-b8e5-cf82e54c18be,David Johnson,57,Female,Married,High School,Salaried,70995.84,11281.94,Car,449,36,Rejected,2025-06-27
+9b709d4d-b972-42ee-85f1-10c433ee9a60,Carlos Banks,51,Male,Single,PhD,Unemployed,135389.15,40458.96,Personal,847,12,Pending,2025-01-13
+dc872770-1e5c-4cf8-8219-bd135f1f6c57,Kendra Curry,24,Female,Single,PhD,Self-employed,139343.17,46013.62,Education,620,60,Approved,2025-06-20
+47393c8b-aebb-4981-bc32-4979c5d85360,Andrew Webster,50,Other,Divorced,High School,Retired,68542.36,41921.57,Car,749,60,Approved,2025-07-19
+641604bb-2c65-434b-b729-c002f7fde875,Timothy Bennett,51,Other,Married,Master,Unemployed,54711.57,35233.88,Business,803,24,Pending,2025-06-24
